@@ -8,5 +8,5 @@
 
 * MMMSS: https://www.geepawhill.org/2021/09/29/many-more-much-smaller-steps-first-sketch/
 
-* Clean code https://github.com/506612e9-6a52-4068-8b55-4f5779040614
+* Clean code : https://github.com/dmerejkowsky/2023-2024-mines-python/blob/master/03-clean-code.pdf
 
